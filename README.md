@@ -23,7 +23,7 @@ The code for these is private; the products are live.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [tokforge](https://github.com/zainulwahaj/tokforge) | BPE tokenizer written from scratch in Rust, with a Python package on PyPI. Token ids identical to tiktoken for GPT-2, GPT-4 and GPT-4o, checked on 110M differential inputs. [Live demo](https://tokforge.clairoai.tech). | Rust, PyO3, GitHub Actions |
+| [tokforge](https://github.com/zainulwahaj/tokforge) | BPE tokenizer written from scratch in Rust, with a Python package on PyPI. Token ids identical to tiktoken for GPT-2, GPT-4 and GPT-4o, checked on 110M differential inputs. [Live demo](https://tokforge.pages.dev). | Rust, PyO3, GitHub Actions |
 | [SecureVault](https://github.com/zainulwahaj/SecureVault) | File vault where all encryption happens in the browser, so the server cannot read what it stores. | Next.js, FastAPI, libsodium, PostgreSQL |
 | [RecipeHub](https://github.com/zainulwahaj/recipehub-be) | Recipe platform with AI generation from ingredients, JWT auth and role-based access. [Frontend](https://github.com/zainulwahaj/recipehub-fe). | FastAPI on AWS Lambda, React 19 |
 | [termview](https://github.com/zainulwahaj/termview) | Images, GIFs and video in the terminal, with audio. [Browser version](https://termview-web.vercel.app). | Python, React |
@@ -34,4 +34,4 @@ The code for these is private; the products are live.
 
 - Email: zainulwhaj4@gmail.com
 - LinkedIn: [zain-ul-whaj-a6678719a](https://www.linkedin.com/in/zain-ul-whaj-a6678719a)
-- Portfolio: [portfolio-orpin-eight-48.vercel.app](https://portfolio-orpin-eight-48.vercel.app)
+- Portfolio: [zainulwahaj.pages.dev](https://zainulwahaj.pages.dev)
