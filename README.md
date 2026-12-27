@@ -33,5 +33,5 @@ The code for these is private; the products are live.
 ## Contact
 
 - Email: zainulwhaj4@gmail.com
-- LinkedIn: [zain-ul-whaj-a6678719a](https://www.linkedin.com/in/zain-ul-whaj-a6678719a)
+- LinkedIn: [zain-ul-wahaj](https://www.linkedin.com/in/zain-ul-wahaj)
 - Portfolio: [zainulwahaj.pages.dev](https://zainulwahaj.pages.dev)
