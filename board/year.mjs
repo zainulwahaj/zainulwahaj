@@ -83,7 +83,9 @@ for (let row = 0; row < 7; row++) {
     const c = days[row];
     if (c === undefined) return;
     const x = week * p + ox;
-    if (c === 0) { faces(x, base - 2.4, 2.4).forEach((d, i) => { ground[i] += d; }); return; }
+    // every day gets its slab of ground, so the grid stays whole while the towers are down
+    faces(x, base - 2.4, 2.4).forEach((d, i) => { ground[i] += d; });
+    if (c === 0) return;
     const h = 4 + CITY.top * Math.sqrt(c / most), [front, roof, side] = TONE[level(c)], [a, b, d] = faces(x, base - h, h);
     // each tower grows from its own foot; the wave runs along the weeks
     towers.push(`<g class="t" style="transform-origin:0 ${f(base)}px;animation-delay:${(week * 0.024).toFixed(2)}s"><path fill="${front}" d="${a}"/><path fill="${roof}" d="${b}"/><path fill="${side}" d="${d}"/></g>`);
